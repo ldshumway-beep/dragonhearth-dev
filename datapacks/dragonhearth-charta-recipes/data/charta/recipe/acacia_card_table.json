@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "PSP",
+    "L L"
+  ],
+  "key": {
+    "P": {
+      "item": "minecraft:acacia_planks"
+    },
+    "S": {
+      "item": "minecraft:acacia_slab"
+    },
+    "L": {
+      "item": "minecraft:acacia_log"
+    }
+  },
+  "result": {
+    "id": "charta:acacia_card_table",
+    "count": 1
+  }
+}

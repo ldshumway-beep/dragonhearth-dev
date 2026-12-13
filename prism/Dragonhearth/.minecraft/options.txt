@@ -1,0 +1,1 @@
+resourcePacks:["vanilla","mod_resources","file/Xaeros-Vanilla-GUI.zip","file/Xaeros-Map-Frame-Frilled.zip"]

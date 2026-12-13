@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "PSP",
+    "L L"
+  ],
+  "key": {
+    "P": {
+      "item": "minecraft:mangrove_planks"
+    },
+    "S": {
+      "item": "minecraft:mangrove_slab"
+    },
+    "L": {
+      "item": "minecraft:mangrove_log"
+    }
+  },
+  "result": {
+    "id": "charta:mangrove_card_table",
+    "count": 1
+  }
+}

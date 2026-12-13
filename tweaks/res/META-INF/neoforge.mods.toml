@@ -1,0 +1,81 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "MIT"
+
+[[mods]]
+modId = "dragonhearth_tweaks"
+version = "1.11.0"
+displayName = "Dragonhearth Tweaks"
+authors = "Dragonhearth"
+description = '''
+Small tweaks for the Dragonhearth pack.
+- Explorer's Map (experimental, off by default): treasure-map style biome layer on Xaero's maps.
+- Dragons: dying resets a wild dragon's anger and taming progress; tamed dragons are unaffected. Ops can run /dragonforgive <player>.
+- FTB sidebar: FTB Library's button bar can sit in the top middle (client config).
+- Sun burn: the Door Knight burns in daylight like a zombie.
+- Champions: only hostile mobs can become champions.
+- Creeper craters: creeper blasts keep their full damage and knockback but break fewer blocks (config: config/dragonhearth_tweaks-common.toml).
+'''
+
+[[dependencies.dragonhearth_tweaks]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.dragonhearth_tweaks]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1,1.22)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.dragonhearth_tweaks]]
+modId = "champions"
+type = "optional"
+versionRange = "*"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.dragonhearth_tweaks]]
+modId = "faunaengine"
+type = "optional"
+versionRange = "*"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.dragonhearth_tweaks]]
+modId = "xaerominimap"
+type = "optional"
+versionRange = "*"
+ordering = "AFTER"
+side = "CLIENT"
+
+[[dependencies.dragonhearth_tweaks]]
+modId = "xaeroworldmap"
+type = "optional"
+versionRange = "*"
+ordering = "AFTER"
+side = "CLIENT"
+
+[[dependencies.dragonhearth_tweaks]]
+modId = "petrichor"
+type = "optional"
+versionRange = "*"
+ordering = "AFTER"
+side = "CLIENT"
+
+[[dependencies.dragonhearth_tweaks]]
+modId = "distanthorizons"
+type = "optional"
+versionRange = "*"
+ordering = "AFTER"
+side = "CLIENT"
+
+[[dependencies.dragonhearth_tweaks]]
+modId = "jade"
+type = "optional"
+versionRange = "*"
+ordering = "NONE"
+side = "BOTH"

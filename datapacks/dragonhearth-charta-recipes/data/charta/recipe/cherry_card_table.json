@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "PSP",
+    "L L"
+  ],
+  "key": {
+    "P": {
+      "item": "minecraft:cherry_planks"
+    },
+    "S": {
+      "item": "minecraft:cherry_slab"
+    },
+    "L": {
+      "item": "minecraft:cherry_log"
+    }
+  },
+  "result": {
+    "id": "charta:cherry_card_table",
+    "count": 1
+  }
+}

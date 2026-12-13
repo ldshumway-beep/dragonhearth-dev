@@ -1,0 +1,12 @@
+# Mods only on CurseForge (name | CurseForge page | file ID | file name). Downloaded directly from CurseForge on each PC.
+MineColonies|https://www.curseforge.com/minecraft/mc-mods/minecolonies|9624268|minecolonies-1.1.1420-1.21.1.jar
+Structurize|https://www.curseforge.com/minecraft/mc-mods/structurize|9556249|structurize-1.0.839-1.21.1.jar
+BlockUI|https://www.curseforge.com/minecraft/mc-mods/blockui|9137005|blockui-1.0.212-1.21.1-snapshot.jar
+Domum Ornamentum|https://www.curseforge.com/minecraft/mc-mods/domum-ornamentum|9394376|domum-ornamentum-1.0.237-snapshot-main.jar
+Multi-Piston|https://www.curseforge.com/minecraft/mc-mods/multi-piston|7097877|multipiston-1.2.58-1.21.1.jar
+The Twilight Forest|https://www.curseforge.com/minecraft/mc-mods/the-twilight-forest|7797302|twilightforest-1.21.1-4.8.3345-universal.jar
+Tweaks addon for MineColonies|https://www.curseforge.com/minecraft/mc-mods/minecolonies-tweaks|9454104|MineColonies_Tweaks-1.21.1-3.34.jar
+Compatibility addon for MineColonies|https://www.curseforge.com/minecraft/mc-mods/minecolonies-compatibility|9454723|MineColonies_Compatibility-1.21.1-3.61.jar
+CreateColonies|https://www.curseforge.com/minecraft/mc-mods/createcolonies|8956260|createcolonies-2.0.7.jar
+MineColonies Mages|https://www.curseforge.com/minecraft/mc-mods/minecolonies-mages-ironspells-integration|8441293|minecolonies-mages-v2.3-neoforge-1.21.1.jar
+Cataclysm of Chaos|https://www.curseforge.com/minecraft/mc-mods/cataclysm-of-chaos|9328558|cataclysm_of_chaos-1.3.0-neoforge-1.21.1.jar

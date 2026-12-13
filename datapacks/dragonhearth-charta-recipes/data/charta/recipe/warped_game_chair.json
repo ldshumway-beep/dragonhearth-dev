@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "P ",
+    "PS",
+    "LL"
+  ],
+  "key": {
+    "P": {
+      "item": "minecraft:warped_planks"
+    },
+    "S": {
+      "item": "minecraft:warped_slab"
+    },
+    "L": {
+      "item": "minecraft:warped_stem"
+    }
+  },
+  "result": {
+    "id": "charta:warped_game_chair",
+    "count": 1
+  }
+}

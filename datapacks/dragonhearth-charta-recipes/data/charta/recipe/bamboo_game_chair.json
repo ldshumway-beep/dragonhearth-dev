@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "P ",
+    "PS",
+    "LL"
+  ],
+  "key": {
+    "P": {
+      "item": "minecraft:bamboo_planks"
+    },
+    "S": {
+      "item": "minecraft:bamboo_slab"
+    },
+    "L": {
+      "item": "minecraft:bamboo_block"
+    }
+  },
+  "result": {
+    "id": "charta:bamboo_game_chair",
+    "count": 1
+  }
+}

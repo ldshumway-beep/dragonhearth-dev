@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SLS",
+    " P "
+  ],
+  "key": {
+    "P": {
+      "item": "minecraft:jungle_planks"
+    },
+    "S": {
+      "item": "minecraft:jungle_slab"
+    },
+    "L": {
+      "item": "minecraft:jungle_log"
+    }
+  },
+  "result": {
+    "id": "charta:jungle_bar_stool",
+    "count": 1
+  }
+}

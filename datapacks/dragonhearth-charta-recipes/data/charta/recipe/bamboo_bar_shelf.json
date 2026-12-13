@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SLS",
+    "SLS"
+  ],
+  "key": {
+    "S": {
+      "item": "minecraft:bamboo_slab"
+    },
+    "L": {
+      "item": "minecraft:bamboo_block"
+    }
+  },
+  "result": {
+    "id": "charta:bamboo_bar_shelf",
+    "count": 1
+  }
+}

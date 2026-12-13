@@ -1,0 +1,13 @@
+# Secrets: never commit these
+bot-config.json
+server.properties
+*.env
+# Build output
+tweaks/out/
+tweaks/pkg/
+tweaks/*.jar
+server-bot/build/
+server-bot/ServerBot.jar
+datapacks/*.zip
+__pycache__/
+*.class

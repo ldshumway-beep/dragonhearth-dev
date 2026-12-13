@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SLS",
+    " P "
+  ],
+  "key": {
+    "P": {
+      "item": "minecraft:cherry_planks"
+    },
+    "S": {
+      "item": "minecraft:cherry_slab"
+    },
+    "L": {
+      "item": "minecraft:cherry_log"
+    }
+  },
+  "result": {
+    "id": "charta:cherry_bar_stool",
+    "count": 1
+  }
+}

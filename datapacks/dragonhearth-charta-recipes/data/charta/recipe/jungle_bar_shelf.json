@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SLS",
+    "SLS"
+  ],
+  "key": {
+    "S": {
+      "item": "minecraft:jungle_slab"
+    },
+    "L": {
+      "item": "minecraft:jungle_log"
+    }
+  },
+  "result": {
+    "id": "charta:jungle_bar_shelf",
+    "count": 1
+  }
+}

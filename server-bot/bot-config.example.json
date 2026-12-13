@@ -1,0 +1,35 @@
+{
+  "_help": "Settings for the Discord server bot. After changing anything here, restart the bot (log out and back in, or run 'Start Bot (with window).cmd'). See README.txt.",
+  "token": "PASTE_YOUR_DISCORD_BOT_TOKEN_HERE",
+  "guildName": "",
+  "controlChannel": "server-control",
+  "starterRole": "Server Starter",
+  "modVote": {
+    "enabled": true,
+    "hours": 24,
+    "needsRole": true
+  },
+  "servers": [
+    {
+      "id": "dragonhearth",
+      "name": "Dragonhearth",
+      "directory": "H:\\Servers\\Minecraft\\Dragonhearth",
+      "startCommand": [
+        "cmd.exe",
+        "/c",
+        "call",
+        "Start Server (auto-update).bat"
+      ],
+      "gamePort": 25565,
+      "rconPort": 25575,
+      "rconPassword": "SAME_AS_rcon.password_IN_server.properties",
+      "playersCommand": "list",
+      "stopCommands": [
+        "stop"
+      ],
+      "idleMinutes": 15,
+      "startTimeoutMinutes": 15,
+      "note": "Minecraft 1.21.1 modpack. Address: 69.39.38.2"
+    }
+  ]
+}
